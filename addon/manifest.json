@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "PDF Craft",
+  "version": "1.0.0",
+  "description": "Translate PDFs while preserving layout, OCR scanned PDFs to EPUB or Markdown, and create bilingual academic editions directly inside Zotero.",
+  "homepage_url": "https://pdfcraft.ai/",
+  "author": "PDF Craft Team",
+  "icons": {
+    "48": "content/icons/icon-48.png",
+    "96": "content/icons/icon-96.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "pdf-craft@pdfcraft.ai",
+      "update_url": "https://raw.githubusercontent.com/oomol-lab/zotero-pdf-craft/main/update.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}

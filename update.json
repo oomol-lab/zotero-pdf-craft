@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "pdf-craft@pdfcraft.ai": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/oomol-lab/zotero-pdf-craft/releases/download/v1.0.0/zotero-pdf-craft-1.0.0.xpi",
+          "update_hash": "sha256:946340beda49a2bc7c681894687bae1fbbee79b93a6fac715ddc0b5730aa5dea",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

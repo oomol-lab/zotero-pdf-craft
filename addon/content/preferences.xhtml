@@ -1,0 +1,88 @@
+<linkset>
+  <html:link rel="localization" href="pdf-craft.ftl" />
+</linkset>
+<vbox id="pdfcraft-prefpane" onload="window.PdfCraftPrefs &amp;&amp; window.PdfCraftPrefs.init(window)">
+  <groupbox>
+    <label><html:h2 data-l10n-id="pdfcraft-pref-heading-account">PDF Craft Account</html:h2></label>
+    <html:p data-l10n-id="pdfcraft-pref-intro" style="margin: 4px 0 12px 0; opacity: 0.85;">
+      Translate academic PDFs while preserving layout, OCR scanned papers to EPUB or Markdown, and attach results directly to your Zotero items.
+    </html:p>
+
+    <vbox style="gap: 8px;">
+      <html:label for="pdfcraft-pref-apikey" data-l10n-id="pdfcraft-pref-apikey-label" style="font-weight: 600;">
+        PDF Craft API Key
+      </html:label>
+      <hbox align="center" style="gap: 8px;">
+        <html:input
+          id="pdfcraft-pref-apikey"
+          type="password"
+          placeholder="pcc_..."
+          style="flex: 1; min-width: 280px; padding: 6px 8px;"
+        />
+        <html:button id="pdfcraft-pref-toggle-key" type="button" data-l10n-id="pdfcraft-pref-show">Show</html:button>
+        <html:button id="pdfcraft-pref-test-key" type="button" data-l10n-id="pdfcraft-pref-test">Test Key</html:button>
+      </hbox>
+      <hbox align="center" style="gap: 10px;">
+        <html:button id="pdfcraft-pref-get-key" type="button" data-l10n-id="pdfcraft-pref-get-key">
+          Get API Key on pdfcraft.ai
+        </html:button>
+        <html:span id="pdfcraft-pref-status" style="font-size: 12px; opacity: 0.85;"></html:span>
+      </hbox>
+    </vbox>
+  </groupbox>
+
+  <groupbox>
+    <label><html:h2 data-l10n-id="pdfcraft-pref-heading-options">Conversion and Translation Defaults</html:h2></label>
+
+    <vbox style="gap: 10px;">
+      <hbox align="center" style="gap: 8px;">
+        <html:label for="pdfcraft-pref-lang" data-l10n-id="pdfcraft-pref-lang-label" style="min-width: 170px;">
+          Target Language
+        </html:label>
+        <html:select id="pdfcraft-pref-lang" style="flex: 1; padding: 5px 8px;"></html:select>
+      </hbox>
+
+      <hbox align="center" style="gap: 8px;">
+        <html:label for="pdfcraft-pref-bilingual-mode" data-l10n-id="pdfcraft-pref-bilingual-mode-label" style="min-width: 170px;">
+          EPUB Translation Layout
+        </html:label>
+        <html:select id="pdfcraft-pref-bilingual-mode" style="flex: 1; padding: 5px 8px;">
+          <html:option value="bilingual" data-l10n-id="pdfcraft-pref-mode-bilingual">Bilingual (Original + Translation)</html:option>
+          <html:option value="bilingual-inline" data-l10n-id="pdfcraft-pref-mode-bilingual-inline">Bilingual Inline</html:option>
+          <html:option value="replace" data-l10n-id="pdfcraft-pref-mode-replace">Translation Only</html:option>
+        </html:select>
+      </hbox>
+
+      <hbox align="center" style="gap: 8px;">
+        <html:input id="pdfcraft-pref-refinement" type="checkbox" />
+        <html:label for="pdfcraft-pref-refinement" data-l10n-id="pdfcraft-pref-refinement-label">
+          Enable layout refinement and footnote extraction for scanned PDFs
+        </html:label>
+      </hbox>
+
+      <vbox style="gap: 4px;">
+        <html:label for="pdfcraft-pref-prompt" data-l10n-id="pdfcraft-pref-prompt-label">
+          Custom Translation Prompt (optional)
+        </html:label>
+        <html:textarea
+          id="pdfcraft-pref-prompt"
+          rows="3"
+          placeholder="Example: Keep domain-specific terminology accurate and preserve mathematical notation."
+          style="width: 100%; padding: 6px 8px;"
+        ></html:textarea>
+      </vbox>
+
+      <hbox align="center" style="gap: 8px;">
+        <html:label for="pdfcraft-pref-baseurl" data-l10n-id="pdfcraft-pref-baseurl-label" style="min-width: 170px;">
+          API Base URL
+        </html:label>
+        <html:input
+          id="pdfcraft-pref-baseurl"
+          type="text"
+          placeholder="https://api.pdfcraft.ai/v1/pcc-api"
+          style="flex: 1; padding: 5px 8px;"
+        />
+      </hbox>
+    </vbox>
+  </groupbox>
+</vbox>
